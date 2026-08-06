@@ -1,7 +1,7 @@
 export const cardVariants = {
     hidden: (i) => ({
         opacity: 0,
-        x: i % 2 === 0 ? -150 : 150,
+        x: i % 2 === 0 ? -50 : 50,
         y: 0,
     }),
     visible: (i) => ({

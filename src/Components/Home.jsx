@@ -107,8 +107,11 @@ const Home = () => {
               <img
                 src={kuldeep}
                 alt="Kuldeep Gupta"
+                loading="lazy"
+                decoding="async"
                 className="w-64 h-64 sm:w-76 sm:h-76 rounded-full object-cover border-4 border-white
                   hover:scale-105 transition-transform duration-300"
+
               />
             </motion.div>
 

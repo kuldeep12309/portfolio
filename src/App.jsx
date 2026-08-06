@@ -12,7 +12,7 @@ import "./App.css";
 
 function App() {
   return (
-    <>
+    <div  className=" mx-auto max-w-full">
       <video
         autoPlay
         loop
@@ -31,7 +31,7 @@ function App() {
         <Route path="/contact" element={<Contact />} />
       </Routes>
       <Footer />
-    </>
+    </div>
   );
 }
 

@@ -108,20 +108,17 @@ const Project = () => {
             {filteredProjects.map((project, idx) => (
               <motion.div
                 key={project.id}
-                layout
                 custom={idx}
                 initial="hidden"
-                animate="visible"
-                exit={{ opacity: 0, scale: 0.9 }}
                 variants={cardVariants}
-                whileHover={{ y: -8 }}
+                viewport={{ once: false, amount: 0.25 }}
+                whileInView="visible"
+                whileHover="hover"
                 className="group relative flex flex-col rounded-2xl overflow-hidden
                   bg-white/80 backdrop-blur-md border border-white/60
                   shadow-md hover:shadow-2xl transition-shadow duration-300"
               >
-                {/* Gradient hover ring */}
                 <div />
-
                 {/* Project number */}
                 <span
                   className="absolute top-3 left-3 z-10 text-xs font-bold text-white/90
